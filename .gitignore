@@ -1,0 +1,13 @@
+ArchRLogs/
+QualityControl/
+tmp/
+
+*.arrow
+*.log
+Rplots.pdf
+
+TH_multiome/
+TH_multiome_filtered/
+TH_multiome_filtered_UMAP/
+
+markers_done.txt

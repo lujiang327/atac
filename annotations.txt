@@ -1,0 +1,4 @@
+# Fill this after inspecting TH_multiome_filtered_UMAP_BothSamples_CombinedClusters_UMAP.pdf.
+# Format is one cluster,label pair per line with no header, for example:
+# 1,Excitatory_neuron
+# 2,Inhibitory_neuron

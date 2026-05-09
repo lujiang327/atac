@@ -1,0 +1,30 @@
+# Project configuration for the TH multiome analysis.
+project_name: "TH_multiome"
+
+# samples.tsv is the source of sample metadata. Fragment and matrix paths in
+# that table are resolved relative to sample_base_dir when they are not absolute.
+samples_tsv: "samples.tsv"
+sample_base_dir: "/Users/louis/Desktop/lab/code/r_demo"
+
+# The core aligned these libraries against the 10x mouse GRCm39 ARC reference.
+genome: "mm39"
+genome_reference: "/Users/louis/Desktop/lab/data/genome_reference/refdata-cellranger-arc-GRCm39-2024-A"
+
+threads: 4
+
+filter_suffix: "_filtered"
+umap_suffix: "_UMAP"
+annotation_suffix: "_annotated"
+peaks_suffix: "_peaks"
+motif_suffix: "_motifs"
+
+MarkerGenes: "markers.txt"
+ANNOTATIONS: "annotations.txt"
+run_annotation: false
+
+min_tss_enrichment: 10
+min_nfrags: 1000
+min_gex_ngenes: 1000
+max_gex_ngenes: 7000
+min_gex_numi: 1500
+max_gex_numi: 30000
