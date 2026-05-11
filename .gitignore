@@ -5,6 +5,7 @@ tmp/
 *.arrow
 *.log
 Rplots.pdf
+.DS_Store
 
 TH_multiome/
 TH_multiome_filtered/
